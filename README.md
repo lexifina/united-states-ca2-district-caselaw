@@ -1,6 +1,6 @@
 # US case law: The federal district courts of the Second Circuit
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Second Circuit, United States, which global-law reads at `united-states/ca2-district/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the federal district courts of the Second Circuit, United States, which global-law reads at `united-states/federal/ca2-district/caselaw/`.
 
 Every published opinion of the federal district courts of the Second Circuit in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 93,157 decisions from 1785-01-01 to the end of the source (F. Supp., F. Supp. 2d, F., F.R.D., F. Cas., F. Supp. 3d, F.2d, B.R., Day, Abb.N. Cas., How. Pr., Conn. and 9 more).
